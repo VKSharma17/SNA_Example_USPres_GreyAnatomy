@@ -1,0 +1,208 @@
+# ==========================================
+# SOCIAL NETWORK ANALYSIS PROJECT - .gitignore
+# ==========================================
+
+# ===================
+# PYTHON & PACKAGES
+# ===================
+# Python bytecode files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# C extensions
+*.c
+*.o
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# ===================
+# VIRTUAL ENVIRONMENTS
+# ===================
+venv/
+ENV/
+env/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ===================
+# IDE & EDITOR FILES
+# ===================
+# VS Code
+.vscode/
+.VS Code/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt][a-z]
+Session.vim
+.exrc
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ===================
+# JUPYTER NOTEBOOKS
+# ===================
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Jupyter Lab settings
+.jupyterlab-settings/
+.jupyter/
+
+# IPython
+.ipython/
+.ipython_history
+.profile
+
+# ===================
+# OPERATING SYSTEM
+# ===================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+
+# ===================
+# DATA & OUTPUT FILES
+# ===================
+# Generated images/plots
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.pdf
+
+# Generated graphs/visualizations
+*.gv
+*.gv.pdf
+
+# Temporary data files
+*.tmp
+*.temp
+*.cache
+
+# CSV files (if generated, keep originals)
+# Uncomment if you have generated CSV files to exclude
+# *.csv
+
+# ===================
+# LOG & DEBUG FILES
+# ===================
+*.log
+*.log.*
+debug.txt
+.debug
+
+# ===================
+# SYSTEM & MISC FILES
+# ===================
+.env
+.env.local
+.env.*.local
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.bak
+*.orig
+
+# ===================
+# BUILD & COMPILATION
+# ===================
+*.o
+*.a
+*.so
+*.out
+*.exe
+*.dylib
+
+# ===================
+# DOCUMENTATION BUILDS
+# ===================
+site/
+docs/_build/
+htmldocs/
+
+# ===================
+# KEEPING IMPORTANT FILES
+# ===================
+# Make sure these are tracked:
+!.gitkeep
+!requirements.txt
+!*.ipynb
+!*.csv
+!*.jpg
+!*.png
